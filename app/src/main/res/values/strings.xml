@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">actividad-fisica-sensores</string>
+    <string name="activity_name_hint">Nombre de la actividad</string>
+    <string name="duration_hint">Duracion de la actividad</string>
+    <string name="save_button">Guardar</string>
+    <string name="finish_button">Cerrar Actividad</string>
+</resources>
